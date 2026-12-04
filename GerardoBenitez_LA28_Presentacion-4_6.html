@@ -1145,6 +1145,22 @@ hr.divider {
   .marca-zonas { grid-template-columns: 1fr; grid-template-rows: none; grid-auto-flow: row; }
   .marca-vacio { display: none !important; }
 }
+
+/* Desglose por concepto (#s4) */
+.invest-box{margin-top:28px;background:rgba(255,255,255,0.03);border:1px solid rgba(201,168,76,0.25);border-radius:14px;padding:28px 32px;}
+.invest-kicker{font-family:'Barlow Condensed';font-size:13px;letter-spacing:3px;color:var(--silver);text-transform:uppercase;margin-bottom:6px;}
+.invest-title{font-family:'Bebas Neue';font-size:34px;color:var(--white);letter-spacing:1px;line-height:1.05;}
+.invest-lead{font-size:14px;color:var(--silver);line-height:1.6;margin:8px 0 18px;max-width:760px;}
+.invest-row{margin-top:16px;}
+.invest-label{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;}
+.invest-pct{font-family:'Bebas Neue';font-size:34px;line-height:1;min-width:56px;}
+.invest-name{font-family:'Barlow Condensed';font-size:17px;font-weight:600;color:var(--white);letter-spacing:1px;text-transform:uppercase;flex:1;}
+.invest-amt{font-family:'Barlow Condensed';font-size:16px;color:var(--silver);letter-spacing:0.5px;}
+.invest-track{height:8px;background:rgba(255,255,255,0.06);border-radius:4px;margin:6px 0 6px;overflow:hidden;}
+.invest-fill{height:100%;border-radius:4px;}
+.invest-det{font-size:13px;color:var(--silver);line-height:1.55;}
+.invest-foot{margin-top:20px;padding-top:16px;border-top:1px solid rgba(255,255,255,0.08);font-size:14px;color:var(--white);line-height:1.6;}
+@media (max-width:600px){.invest-box{padding:20px 18px;}.invest-title{font-size:28px;}.invest-pct{font-size:28px;min-width:46px;}.invest-name{font-size:15px;}}
 </style>
 
 
@@ -1490,12 +1506,12 @@ hr.divider {
       <div style="display:flex;flex-direction:column;gap:10px;margin-top:16px;">
         <div style="border-left:3px solid var(--gold);padding:10px 14px;background:rgba(201,168,76,0.05);border-radius:0 10px 10px 0;">
           <div style="font-size:12px;color:var(--silver);line-height:1.65;">
-            <strong style="color:var(--white);">Rendimiento de Élite:</strong> Entreno con Diego Romero, el estratega que ya puso atletas en el podio de Tokio y París. En mi barco de apoyo no hay teoría; hay mentalidad de medalla.
+            <strong style="color:var(--white);">Rendimiento de Élite:</strong> Mi plan 2027–2028 integra como coach de vela a Diego Romero, medallista olímpico en Pekín 2008 y estratega con atletas en Tokio y París. En mi barco de apoyo no hay teoría; hay mentalidad de medalla.
           </div>
         </div>
         <div style="border-left:3px solid var(--cyan);padding:10px 14px;background:rgba(0,212,255,0.04);border-radius:0 10px 10px 0;">
           <div style="font-size:12px;color:var(--silver);line-height:1.65;">
-            <strong style="color:var(--white);">Impacto Global Constante:</strong> De 10 a 12 regatas internacionales al año (Alemania, España, Francia, Brasil). Velocidad, adrenalina y contenido de alto impacto en los escenarios más competitivos del planeta.
+            <strong style="color:var(--white);">Impacto Global Constante:</strong> Compito en las sedes clave del circuito olímpico: Fortaleza (Brasil), Mallorca (España), Hyères (Francia) y Long Beach (EE. UU.), sede de LA28. Velocidad, adrenalina y contenido de alto impacto en los escenarios más competitivos del planeta.
           </div>
         </div>
         <div style="border-left:3px solid var(--lime);padding:10px 14px;background:rgba(0,229,160,0.04);border-radius:0 10px 10px 0;">
@@ -1544,7 +1560,7 @@ hr.divider {
   <div class="slide-accent"></div>
   <div class="label">Ruta de clasificación 2026–2028</div>
   <div class="slide-title" style="font-size:clamp(36px,5vw,72px);line-height:0.95;">De <span>Centroamericanos</span> a los<br><span class="cyan">Juegos Olímpicos LA28</span></div>
-  <div class="slide-subtitle" style="margin-bottom:40px;">Calendario de 5 etapas hacia Los Ángeles 2028. <strong style="color:var(--white);">Una plataforma de visibilidad anual</strong> con más de 12 competencias internacionales y cobertura mediática continua.</div>
+  <div class="slide-subtitle" style="margin-bottom:40px;">Calendario de 5 etapas hacia Los Ángeles 2028. <strong style="color:var(--white);">Una plataforma de visibilidad anual</strong> en las regatas que define el ciclo olímpico: el Mundial, Mallorca, Hyères y Long Beach, sede de LA28.</div>
 
   <div class="ruta-track" style="display:flex;gap:0;align-items:flex-start;position:relative;">
 
@@ -1608,7 +1624,7 @@ hr.divider {
     <div class="card card-cyan fade-up" style="border:1px solid rgba(201,168,76,0.4);">
       <div style="font-size:11px;letter-spacing:2px;color:var(--gold2);font-family:'Barlow Condensed';text-transform:uppercase;margin-bottom:8px;">El referente de México</div>
       <div style="font-family:'Bebas Neue';font-size:22px;margin-bottom:8px;color:var(--white);">Campeón Nacional 2026 · ILCA 7<br><span style="color:var(--gold);">= México en el Mundial 2027</span></div>
-      <div style="font-size:15px;color:var(--silver);">Campeón Nacional 2026 y más de 8 años como Campeón Nacional, el título más largo en la historia de la clase en México. <strong style="color:var(--white);">Con el cupo ya asegurado, Gerardo representa a México en el Mundial de Clases Olímpicas 2027, el evento que asigna los pases a LA28.</strong></div>
+      <div style="font-size:15px;color:var(--silver);">Campeón Nacional 2026 y más de 8 años como Campeón Nacional, el título más largo en la historia de la clase en México. <strong style="color:var(--white);">Con el cupo ya asegurado, represento a México en el Mundial de Clases Olímpicas 2027, el evento que asigna los pases a LA28.</strong></div>
     </div>
     <div class="card card-gold fade-up" style="border:2px solid rgba(201,168,76,0.5);position:relative;">
       <div style="position:absolute;top:-1px;right:16px;background:var(--gold);color:#000;font-family:'Barlow Condensed';font-size:10px;font-weight:700;letter-spacing:2px;padding:3px 12px;border-radius:0 0 8px 8px;">★ EVENTO PICO DEL CICLO</div>
@@ -1667,7 +1683,7 @@ hr.divider {
   <div class="slide-accent"></div>
   <div class="label">Equipo técnico y multidisciplinario</div>
   <div class="slide-title" style="font-size:clamp(32px,4.5vw,64px);margin-bottom:8px;">Para competir al más alto nivel en LA28<br>hay que entrenar con quien <span>ya ha estado ahí</span></div>
-  <div class="slide-subtitle" style="margin-bottom:32px;">14 Juegos Olímpicos de experiencia · 4 expertos · 1 atleta</div>
+  <div class="slide-subtitle" style="margin-bottom:32px;">11 Juegos Olímpicos de experiencia · 4 expertos · 1 atleta</div>
 
   <div class="grid-2" style="gap:20px;align-items:stretch;">
 
@@ -1677,7 +1693,7 @@ hr.divider {
           style="width:80px;height:80px;border-radius:50%;object-fit:cover;object-position:center 20%;
                  border:2px solid rgba(201,168,76,0.4);flex-shrink:0;">
         <div>
-          <div class="team-role" style="margin-bottom:4px;">Coach de Vela Principal</div>
+          <div class="team-role" style="margin-bottom:4px;">Coach de Vela · Plan 2027–2028</div>
           <div class="team-name">Diego Romero</div>
         </div>
       </div>
@@ -1740,7 +1756,7 @@ hr.divider {
           style="width:80px;height:80px;border-radius:50%;object-fit:cover;object-position:center 10%;
                  border:2px solid rgba(201,168,76,0.4);flex-shrink:0;">
         <div>
-          <div class="team-role" style="margin-bottom:4px;">Nutrióloga Deportiva · Preparador Físico</div>
+          <div class="team-role" style="margin-bottom:4px;">Nutrióloga Deportiva · Alto Rendimiento</div>
           <div class="team-name">Ivonne Vargas</div>
         </div>
       </div>
@@ -1880,6 +1896,29 @@ hr.divider {
     </div>
   </div>
 
+  <div class="invest-box fade-up">
+    <div class="invest-head">
+      <div class="invest-kicker">En qué se invierte cada peso</div>
+      <div class="invest-title">El viaje es el medio. <span style="color:var(--gold);">El rendimiento es el fin.</span></div>
+      <div class="invest-lead">Desglose del presupuesto 2027–2028 por concepto. Dos de cada tres pesos van directo a entrenamiento, equipo y competencia; los vuelos son solo el 6% del total.</div>
+    </div>
+    <div class="invest-row">
+      <div class="invest-label"><span class="invest-pct" style="color:var(--lime);">63%</span><span class="invest-name">Rendimiento y competencia</span><span class="invest-amt">$2,316,969</span></div>
+      <div class="invest-track"><div class="invest-fill" style="width:63.5%;background:var(--lime);"></div></div>
+      <div class="invest-det">Entrenador de vela · 111 días ($1.25M) · lancha de entrenamiento · equipo multidisciplinario (psiquiatra deportiva, preparador físico y nutrióloga) · renta del barco ILCA 7 · velas y equipo deportivo · inscripciones</div>
+    </div>
+    <div class="invest-row">
+      <div class="invest-label"><span class="invest-pct" style="color:var(--cyan);">29%</span><span class="invest-name">Logística en sede</span><span class="invest-amt">$1,064,176</span></div>
+      <div class="invest-track"><div class="invest-fill" style="width:29.1%;background:var(--cyan);"></div></div>
+      <div class="invest-det">Hospedaje y comida de atleta y entrenador durante regatas y entrenamientos en sede ($849,500) · vuelos y transporte ($214,676)</div>
+    </div>
+    <div class="invest-row">
+      <div class="invest-label"><span class="invest-pct" style="color:var(--silver);">7%</span><span class="invest-name">Beca de manutención</span><span class="invest-amt">$270,000</span></div>
+      <div class="invest-track"><div class="invest-fill" style="width:7.4%;background:var(--silver);"></div></div>
+      <div class="invest-det">Dedicación de tiempo completo al ciclo olímpico</div>
+    </div>
+    <div class="invest-foot">Cada evento tiene un objetivo deportivo medible (pase olímpico, ranking mundial, conocimiento de la sede de LA28) y genera contenido para tu marca. Al cierre de cada uno entrego un reporte de resultados y visibilidad.</div>
+  </div>
 
 </section>
 
@@ -2036,7 +2075,7 @@ hr.divider {
     <div class="tip-ico"><svg class="ico"><use href="#i-bulb"/></svg></div>
     <div>
       <div style="font-family:'Barlow Condensed';font-size:16px;font-weight:700;margin-bottom:4px;">Lo que pocas marcas saben del ILCA 7</div>
-      <div style="font-size:13px;color:var(--silver);line-height:1.6;"><strong style="color:var(--white);">Estrategia de Medios en ILCA 7:</strong> Al competir en más de 12 eventos internacionales por año, la campaña garantiza presencia constante en las sedes clave del circuito mundial. Al ser la clase olímpica individual más numerosa, es el foco principal de las transmisiones y la cobertura fotográfica del campeonato.</div>
+      <div style="font-size:13px;color:var(--silver);line-height:1.6;"><strong style="color:var(--white);">Estrategia de Medios en ILCA 7:</strong> Es la clase olímpica individual con la flota más grande del mundo: el Mundial admite hasta 140 barcos ILCA 7. Competir en las sedes clave del circuito (Fortaleza, Mallorca, Hyères y Long Beach) da a tu marca presencia constante frente a la cobertura fotográfica y de prensa de cada evento.</div>
     </div>
   </div>
 </section>
@@ -2229,12 +2268,12 @@ hr.divider {
 
   <div class="grid-4" style="gap:16px;">
     <div style="background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.07);border-radius:10px;padding:16px;text-align:center;">
-      <div style="font-family:'Bebas Neue';font-size:40px;color:var(--gold);line-height:1;">10–12</div>
-      <div style="font-size:12px;color:var(--silver);font-family:'Barlow Condensed';letter-spacing:1px;text-transform:uppercase;">eventos<br>internacionales/año</div>
+      <div style="font-family:'Bebas Neue';font-size:40px;color:var(--gold);line-height:1;">4</div>
+      <div style="font-size:12px;color:var(--silver);font-family:'Barlow Condensed';letter-spacing:1px;text-transform:uppercase;">sedes clave<br>del circuito/año</div>
     </div>
     <div style="background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.07);border-radius:10px;padding:16px;text-align:center;">
-      <div style="font-family:'Bebas Neue';font-size:40px;color:var(--cyan);line-height:1;">6</div>
-      <div style="font-size:12px;color:var(--silver);font-family:'Barlow Condensed';letter-spacing:1px;text-transform:uppercase;">países en<br>el circuito</div>
+      <div style="font-family:'Bebas Neue';font-size:40px;color:var(--cyan);line-height:1;">140</div>
+      <div style="font-size:12px;color:var(--silver);font-family:'Barlow Condensed';letter-spacing:1px;text-transform:uppercase;">barcos ILCA 7<br>en el Mundial</div>
     </div>
     <div style="background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.07);border-radius:10px;padding:16px;text-align:center;">
       <div style="font-family:'Bebas Neue';font-size:40px;color:var(--lime);line-height:1;">4</div>
@@ -2291,7 +2330,7 @@ hr.divider {
 
     <div class="belief-stat fade-up">
       <div class="belief-ico"><svg class="ico"><use href="#i-users"/></svg></div>
-      <div class="belief-number">6</div>
+      <div class="belief-number">11</div>
       <div class="belief-text">JJ.OO. de experiencia acumulada por el equipo multidisciplinario que respalda este proyecto.</div>
     </div>
 
@@ -2355,7 +2394,7 @@ hr.divider {
       <div class="fade-up" style="border-top:2px solid var(--lime);padding-top:16px;">
         <div style="font-family:'Bebas Neue';font-size:22px;color:var(--lime);margin-bottom:8px;">La Cuna de la Vela Mexicana</div>
         <div style="font-size:13px;color:var(--silver);line-height:1.7;">
-          Valle de Bravo, Estado de México — donde nació y se forjó la vela olímpica en México. Las mismas aguas que formaron a Gerardo hoy sirven de base de preparación para el ciclo más importante de su carrera.
+          Valle de Bravo, Estado de México — donde nació y se forjó la vela olímpica en México. Las mismas aguas que me formaron hoy son mi base de preparación para el ciclo más importante de mi carrera.
         </div>
       </div>
 
