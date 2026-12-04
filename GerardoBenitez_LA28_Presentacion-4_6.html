@@ -1190,6 +1190,9 @@ hr.divider {
 
 /* Celular: cuadrículas que se apilan */
 @media (max-width:700px){.proposito-grid{grid-template-columns:1fr!important;gap:28px!important;}body > section:not(.slide){padding-left:20px!important;padding-right:20px!important;}.fotos-grid{grid-template-columns:repeat(2,1fr)!important;}}
+
+/* Portada en celular */
+@media (max-width:600px){#s0 > img:first-child{top:-10%!important;height:120%!important;object-position:14% 38%!important;}.cover-eyebrow{letter-spacing:2.5px!important;font-size:11px!important;}.cover-badge-txt{letter-spacing:1.5px;line-height:1.7;}}
 </style>
 
 
@@ -1251,10 +1254,10 @@ hr.divider {
   <div style="position:relative;z-index:3;width:100%;
     display:flex;flex-direction:column;align-items:center;gap:0;">
 
-    <div style="font-family:'Barlow Condensed',sans-serif;font-size:10px;
+    <div class="cover-eyebrow" style="font-family:'Barlow Condensed',sans-serif;font-size:10px;
       letter-spacing:6px;text-transform:uppercase;color:#c9a84c;margin-bottom:16px;
       position:relative;z-index:3;">
-      <span class="flag-mx"></span>&nbsp; México · ILCA 7 Láser · Vela Olímpica
+      <span class="flag-mx"></span>&nbsp; México · ILCA 7 Láser · <span style="white-space:nowrap">Vela Olímpica</span>
     </div>
 
     <div style="font-family:'Bebas Neue',sans-serif;font-size:clamp(72px,10vw,140px);
@@ -1289,7 +1292,7 @@ hr.divider {
       position:relative;z-index:3;text-transform:uppercase;">
       <span style="width:7px;height:7px;border-radius:50%;background:#00e5a0;
         animation:pulse 2s infinite;display:inline-block;"></span>
-      Campeón Nacional 2026 · Clasificado al Mundial 2027 · 5.º JJ. Centroamericanos 2026
+      <span class="cover-badge-txt"><span style="white-space:nowrap">Campeón Nacional 2026</span> · <span style="white-space:nowrap">Clasificado al Mundial 2027</span> · <span style="white-space:nowrap">5.º JJ. Centroamericanos 2026</span></span>
     </div>
     <!-- Hashtag -->
     <div style="margin-top:16px;font-family:'Barlow Condensed';font-size:13px;
