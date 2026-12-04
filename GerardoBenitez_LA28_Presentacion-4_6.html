@@ -1161,6 +1161,32 @@ hr.divider {
 .invest-det{font-size:13px;color:var(--silver);line-height:1.55;}
 .invest-foot{margin-top:20px;padding-top:16px;border-top:1px solid rgba(255,255,255,0.08);font-size:14px;color:var(--white);line-height:1.6;}
 @media (max-width:600px){.invest-box{padding:20px 18px;}.invest-title{font-size:28px;}.invest-pct{font-size:28px;min-width:62px;}.invest-name{font-size:15px;}}
+
+/* Clasificación LA28 (#s2) */
+.clasif-box{margin:28px 0 8px;padding:28px 30px;border-radius:16px;background:linear-gradient(135deg,rgba(201,168,76,0.10),rgba(0,212,255,0.05));border:1px solid rgba(201,168,76,0.45);text-align:left;}
+.clasif-kicker{font-family:'Barlow Condensed';font-size:13px;letter-spacing:3px;text-transform:uppercase;color:var(--gold);margin-bottom:6px;}
+.clasif-title{font-family:'Bebas Neue';font-size:40px;line-height:1.02;letter-spacing:1px;color:var(--white);margin-bottom:20px;}
+.clasif-title span{color:var(--gold);}
+.clasif-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;}
+.clasif-card{position:relative;padding:22px 22px 18px 22px;border-radius:12px;background:rgba(5,16,31,0.6);overflow:hidden;}
+.clasif-1{border:2px solid var(--gold);}
+.clasif-2{border:2px solid var(--cyan);}
+.clasif-n{position:absolute;top:-6px;right:14px;font-family:'Bebas Neue';font-size:96px;line-height:1;opacity:0.14;color:var(--white);}
+.clasif-tag{display:inline-block;font-family:'Barlow Condensed';font-size:12px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;padding:4px 10px;border-radius:4px;margin-bottom:10px;}
+.clasif-1 .clasif-tag{background:var(--gold);color:#05101f;}
+.clasif-2 .clasif-tag{background:var(--cyan);color:#05101f;}
+.clasif-name{font-family:'Bebas Neue';font-size:32px;line-height:1.02;letter-spacing:1px;color:var(--white);}
+.clasif-meta{font-family:'Barlow Condensed';font-size:16px;letter-spacing:0.5px;color:var(--silver);margin:4px 0 12px;}
+.clasif-1 .clasif-meta{color:var(--gold2);}
+.clasif-2 .clasif-meta{color:var(--cyan);}
+.clasif-card ul{margin:0;padding-left:18px;}
+.clasif-card li{font-size:14px;line-height:1.55;color:var(--silver);margin-bottom:6px;}
+.clasif-card li strong{color:var(--white);}
+.clasif-foot{margin-top:16px;font-size:14px;line-height:1.6;color:var(--white);}
+.clasif-foot span{display:block;margin-top:6px;font-size:12px;color:rgba(160,174,192,0.7);font-style:italic;}
+@media (max-width:700px){.clasif-box{padding:20px 16px;}.clasif-grid{grid-template-columns:1fr;}.clasif-title{font-size:32px;}.clasif-name{font-size:28px;}.clasif-n{font-size:80px;}}
+/* Legibilidad en celular: ningún texto por debajo de 11 px */
+@media (max-width:600px){[style*="font-size:10px"]{font-size:11px!important;}.content-pill,.budget-tag,.cupo-top{font-size:11px!important;}}
 </style>
 
 
@@ -1516,7 +1542,7 @@ hr.divider {
         </div>
         <div style="border-left:3px solid var(--lime);padding:10px 14px;background:rgba(0,229,160,0.04);border-radius:0 10px 10px 0;">
           <div style="font-size:12px;color:var(--silver);line-height:1.65;">
-            <strong style="color:var(--white);">El Rumbo a LA28:</strong> Cupo asegurado al Mundial de Clases Olímpicas 2027, donde se definen los pases a LA28. El ciclo está en marcha: Santo Domingo 2026 ✓ → Kingston 2026 ✓ → Mundial Fortaleza 2027 → Grand Slams 2027–2028 → LA28.
+            <strong style="color:var(--white);">El Rumbo a LA28:</strong> Cupo asegurado al Mundial de Clases Olímpicas 2027, donde se definen los pases a LA28. El ciclo está en marcha: Santo Domingo 2026 ✓ → Kingston 2026 ✓ → Mundial Fortaleza 2027 → Last Chance Regatta 2028 → LA28, con el circuito Grand Slam 2027–2028 para sostener el ranking.
           </div>
         </div>
       </div>
@@ -1585,21 +1611,21 @@ hr.divider {
       <div class="step-circle"><svg class="ico"><use href="#i-star"/></svg></div>
       <div class="step-connector"></div>
       <div class="step-title">Mundial<br>Fortaleza</div>
-      <div class="step-date">WSC Fortaleza<br>Ene 2027 · Brasil</div>
+      <div class="step-date">WSC Fortaleza, Brasil<br>15–23 ene 2027</div>
       <div class="cupo-badge">
         <div class="cupo-top">✓ Cupo asegurado</div>
         <div class="cupo-num"><span>1</span> de 2</div>
         <div class="cupo-label">plazas de México<br>en el Mundial</div>
       </div>
-      <div class="step-date"><small style="color:#ffd54f;font-size:10px;">Evento pico · Objetivo: pase olímpico</small></div>
+      <div class="step-date"><small style="color:#ffd54f;font-size:10px;">1.er clasificatorio olímpico · Meta: flota Oro</small></div>
     </div>
 
     <div class="ruta-step step-pan fade-up">
       <div class="step-num">ETAPA 4</div>
-      <div class="step-circle"><svg class="ico"><use href="#i-sail"/></svg></div>
+      <div class="step-circle"><svg class="ico"><use href="#i-flag"/></svg></div>
       <div class="step-connector"></div>
-      <div class="step-title">Circuito<br>Grand Slam</div>
-      <div class="step-date">Mallorca · Hyères · Long Beach<br>2027–2028<br><small style="color:var(--gold2);font-size:10px;font-weight:700;">RANKING MUNDIAL + EXPOSICIÓN DE MARCA</small></div>
+      <div class="step-title">Last Chance<br>Regatta</div>
+      <div class="step-date">2028 · Sede por confirmar<br>Plazas no asignadas en el Mundial<br><small style="color:var(--gold2);font-size:10px;font-weight:700;">2.º Y ÚLTIMO CLASIFICATORIO</small></div>
     </div>
 
     <div class="ruta-step step-oli fade-up">
@@ -1618,6 +1644,36 @@ hr.divider {
     </span>
   </div>
 
+  <div class="clasif-box fade-up">
+    <div class="clasif-kicker">Dónde se decide LA28</div>
+    <div class="clasif-title">Dos oportunidades de clasificar. <span>Tu marca en ambas.</span></div>
+    <div class="clasif-grid">
+      <div class="clasif-card clasif-1">
+        <div class="clasif-n">1</div>
+        <div class="clasif-tag">Primer clasificatorio olímpico · Cupo asegurado</div>
+        <div class="clasif-name">Mundial de Clases Olímpicas</div>
+        <div class="clasif-meta">Fortaleza, Brasil · 15 al 23 de enero de 2027</div>
+        <ul>
+          <li>Reúne a la flota olímpica de todo el mundo y reparte el primer bloque de plazas por país para LA28.</li>
+          <li>Compito con 1 de los 2 cupos de México.</li>
+          <li><strong>Meta: flota Oro y la plaza de México en ILCA 7.</strong></li>
+        </ul>
+      </div>
+      <div class="clasif-card clasif-2">
+        <div class="clasif-n">2</div>
+        <div class="clasif-tag">Segundo y último clasificatorio</div>
+        <div class="clasif-name">Last Chance Regatta</div>
+        <div class="clasif-meta">2028 · Sede y fecha por confirmar por World Sailing</div>
+        <ul>
+          <li>Las plazas que no se asignen en el Mundial se reparten aquí, en una sola regata.</li>
+          <li>Es la última puerta a Los Ángeles 2028.</li>
+          <li><strong>Meta: asegurar la plaza olímpica para México.</strong></li>
+        </ul>
+      </div>
+    </div>
+    <div class="clasif-foot">Las plazas olímpicas se asignan por país: como Campeón Nacional y representante de México en el Mundial, soy quien la pelea en el agua. Entre ambos eventos, el circuito Grand Slam (Mallorca, Hyères y Long Beach) mantiene mi ranking y la exposición de tu marca. <span>Fuente: sistema de clasificación de vela para LA28, World Sailing (mayo de 2026).</span></div>
+  </div>
+
   <hr class="divider">
 
   <div class="grid-3" style="margin-top:8px;">
@@ -1629,7 +1685,7 @@ hr.divider {
     <div class="card card-gold fade-up" style="border:2px solid rgba(201,168,76,0.5);position:relative;">
       <div style="position:absolute;top:-1px;right:16px;background:var(--gold);color:#000;font-family:'Barlow Condensed';font-size:10px;font-weight:700;letter-spacing:2px;padding:3px 12px;border-radius:0 0 8px 8px;">★ EVENTO PICO DEL CICLO</div>
       <div style="font-size:11px;letter-spacing:2px;color:var(--gold);font-family:'Barlow Condensed';text-transform:uppercase;margin-bottom:8px;">✓ 1 de los 2 cupos de México · Prioridad máxima 2027</div>
-      <div style="font-family:'Bebas Neue';font-size:22px;margin-bottom:12px;">Mundial Fortaleza · Ene 2027</div>
+      <div style="font-family:'Bebas Neue';font-size:22px;margin-bottom:12px;">Mundial Fortaleza · 15–23 ene 2027</div>
       <div style="display:flex;flex-direction:column;gap:8px;">
         <div style="background:rgba(201,168,76,0.1);border-left:3px solid var(--gold);padding:8px 12px;border-radius:0 6px 6px 0;">
           <div style="font-size:12px;font-family:'Barlow Condensed';font-weight:700;color:var(--gold2);letter-spacing:1px;">OBJETIVO: CONSEGUIR EL PASE OLÍMPICO</div>
@@ -1917,7 +1973,7 @@ hr.divider {
       <div class="invest-track"><div class="invest-fill" style="width:7.4%;background:var(--silver);"></div></div>
       <div class="invest-det">$15,000 al mes durante 18 meses: tiempo completo para entrenar, competir y cumplir los compromisos con mis patrocinadores (contenido, eventos e imagen)</div>
     </div>
-    <div class="invest-foot">Cada evento tiene un objetivo deportivo medible (pase olímpico, ranking mundial, conocimiento de la sede de LA28) y genera contenido para tu marca. Al cierre de cada uno entrego un reporte de resultados y visibilidad.</div>
+    <div class="invest-foot">Cada evento tiene un objetivo deportivo medible: en el Mundial, la flota Oro y la plaza olímpica para México; en Mallorca y Hyères, el ranking mundial; en Long Beach, conocer a fondo la sede de LA28. Cada uno genera contenido para tu marca y al cierre entrego un reporte de resultados y visibilidad.</div>
   </div>
 
 </section>
@@ -2136,7 +2192,7 @@ hr.divider {
           <div style="font-family:'Barlow Condensed';font-size:10px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--cyan);margin-bottom:6px;">Fase Clave</div>
           <div style="font-size:11px;color:var(--silver);line-height:1.55;">
             Mundial Brasil<br>Grand Slams<br>
-            <span style="color:var(--cyan);">Pase olímpico</span>
+            <span style="color:var(--cyan);">1.ª oportunidad olímpica</span>
           </div>
         </div>
 
@@ -2147,7 +2203,7 @@ hr.divider {
             margin:0 auto 8px;font-family:'Bebas Neue';font-size:17px;color:var(--lime);">2028</div>
           <div style="font-family:'Barlow Condensed';font-size:10px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--lime);margin-bottom:6px;">Olímpico</div>
           <div style="font-size:11px;color:var(--silver);line-height:1.55;">
-            Juegos LA28<br>Máxima justa mundial<br>
+            Last Chance Regatta<br>Juegos LA28<br>
             <span style="color:var(--lime);">ROI total</span>
           </div>
         </div>
@@ -2338,7 +2394,7 @@ hr.divider {
     <div class="belief-stat fade-up">
       <div class="belief-ico"><svg class="ico"><use href="#i-target"/></svg></div>
       <div class="belief-number">1</div>
-      <div class="belief-text">Meta clara del ciclo<br>El pase olímpico<br>en el Mundial 2027</div>
+      <div class="belief-text">Meta clara del ciclo<br>La plaza olímpica: Mundial 2027<br>o Last Chance Regatta 2028</div>
     </div>
 
     <div class="belief-stat fade-up">
